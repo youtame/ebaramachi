@@ -29,6 +29,9 @@ def lambda_handler(event, context):
         "odpt:station",
         "odpt:calendar",
         "odpt:train",
+        "odpt:trainNumber",
+        "odpt:trainType",
+        "owl:sameAs"
     )
     for k in allowed_keys:
         val = query_params.get(k)

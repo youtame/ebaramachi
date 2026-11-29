@@ -23,7 +23,7 @@ Resources:
     OdptProxyFunction:
         Type: AWS::Serverless::Function
         Properties:
-            CodeUri: hello_world/
+            CodeUri: main_code/
             Handler: app.lambda_handler
             Events:
                 GetTimetable:
